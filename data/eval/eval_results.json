@@ -1,0 +1,1115 @@
+{
+  "retrieval_dense": {
+    "top_k": 5,
+    "rerank": false,
+    "answerable_count": 45,
+    "unanswerable_count": 10,
+    "chunk_recall_at_k": 0.9556,
+    "page_recall_at_k": 0.9556,
+    "mrr": 0.7941,
+    "oos_abstention_accuracy": 0.4
+  },
+  "retrieval_reranked": {
+    "top_k": 5,
+    "rerank": true,
+    "answerable_count": 45,
+    "unanswerable_count": 10,
+    "chunk_recall_at_k": 0.9778,
+    "page_recall_at_k": 0.9778,
+    "mrr": 0.9407,
+    "oos_abstention_accuracy": 0.4
+  },
+  "nli_benchmark_default": {
+    "nli_model": "cross-encoder/nli-deberta-v3-xsmall",
+    "entail_threshold": 0.5,
+    "contradict_threshold": 0.55,
+    "total_pairs": 24,
+    "accuracy": 0.9583,
+    "per_class": {
+      "supported": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 8
+      },
+      "contradicted": {
+        "precision": 0.8889,
+        "recall": 1.0,
+        "f1": 0.9412,
+        "support": 8
+      },
+      "unsupported": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333,
+        "support": 8
+      }
+    },
+    "hallucination_detector_precision": 1.0,
+    "hallucination_detector_recall": 1.0,
+    "confusion_matrix": {
+      "supported": {
+        "supported": 8
+      },
+      "contradicted": {
+        "contradicted": 8
+      },
+      "unsupported": {
+        "unsupported": 7,
+        "contradicted": 1
+      }
+    }
+  },
+  "nli_benchmark_strict": {
+    "nli_model": "cross-encoder/nli-deberta-v3-xsmall",
+    "entail_threshold": 0.65,
+    "contradict_threshold": 0.55,
+    "total_pairs": 24,
+    "accuracy": 0.9167,
+    "per_class": {
+      "supported": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333,
+        "support": 8
+      },
+      "contradicted": {
+        "precision": 0.8889,
+        "recall": 1.0,
+        "f1": 0.9412,
+        "support": 8
+      },
+      "unsupported": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875,
+        "support": 8
+      }
+    },
+    "hallucination_detector_precision": 0.9412,
+    "hallucination_detector_recall": 1.0,
+    "confusion_matrix": {
+      "supported": {
+        "supported": 7,
+        "unsupported": 1
+      },
+      "contradicted": {
+        "contradicted": 8
+      },
+      "unsupported": {
+        "unsupported": 7,
+        "contradicted": 1
+      }
+    }
+  },
+  "end_to_end": {
+    "provider": "groq",
+    "llm_model": "default",
+    "total_questions": 55,
+    "answerable_questions": 45,
+    "out_of_scope_questions": 10,
+    "answer_keyword_accuracy_raw": 0.837,
+    "answer_keyword_accuracy_verified": 0.6704,
+    "oos_abstention_accuracy": 1.0,
+    "total_claims_generated": 80,
+    "supported_claims": 56,
+    "unsupported_claims": 7,
+    "contradicted_claims": 17,
+    "faithfulness_rate": 0.7,
+    "claim_flag_rate_before_filter": 0.3,
+    "claim_hallucination_rate_after_filter": 0.0,
+    "answers_with_flagged_claims_share": 0.2727,
+    "per_question": [
+      {
+        "id": 1,
+        "category": "facts_numbers",
+        "answerable": true,
+        "question": "As on what date were the PM-KISAN Operational Guidelines revised?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The PM-KISAN Operational Guidelines were revised as on 29.03.2020.",
+        "verified_summary": "The PM-KISAN Operational Guidelines were revised as on 29.03.2020. [1]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 2,
+        "category": "facts_numbers",
+        "answerable": true,
+        "question": "Which Union Ministry and Department issued the PM-KISAN Operational Guidelines?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The guidelines were issued by the Ministry of Agriculture & Farmers\u2019 Welfare and its Department of Agriculture, Cooperation & Farmers\u2019 Welfare (DAC&FW) [1].",
+        "verified_summary": "They were issued by the Department of Agriculture, Cooperation & Farmers\u2019 Welfare (DAC&FW). [1]",
+        "stats": {
+          "total_claims": 2,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 1,
+          "faithfulness": 0.5,
+          "hallucination_rate": 0.5
+        }
+      },
+      {
+        "id": 3,
+        "category": "facts_numbers",
+        "answerable": true,
+        "question": "What is the annual financial benefit provided under the PM-KISAN scheme?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The annual financial benefit is Rs.6000 per year [42].",
+        "verified_summary": "The annual financial benefit is Rs.6000 per year. [42]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 4,
+        "category": "facts_numbers",
+        "answerable": true,
+        "question": "In how many installments and what frequency is the PM-KISAN benefit released?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The PM\u2011KISAN benefit is released in three installments, each every four months (trimester) [42].",
+        "verified_summary": "The benefit is released in three installments. [42] Each installment is released every four months (trimester). [42]",
+        "stats": {
+          "total_claims": 2,
+          "supported": 2,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 5,
+        "category": "eligibility_dates",
+        "answerable": true,
+        "question": "How is a landholder farmer's family defined under PM-KISAN?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "A landholder farmer\u2019s family is defined as a family comprising of husband, wife and minor children who owns cultivable land as per land records of the concerned State/UT.",
+        "verified_summary": "A landholder farmer\u2019s family is a family comprising of husband, wife and minor children who own cultivable land as per land records of the concerned State/UT. [3]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 6,
+        "category": "exclusions",
+        "answerable": true,
+        "question": "Are institutional landholders eligible for PM-KISAN benefits?",
+        "answered": false,
+        "abstained_low_score": false,
+        "raw_summary": "I could not find enough information in the provided document to answer this question.",
+        "verified_summary": "I could not find enough information in the provided document to answer this question.",
+        "stats": {
+          "total_claims": 0,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 7,
+        "category": "exclusions",
+        "answerable": true,
+        "question": "Are former and present holders of constitutional posts eligible under PM-KISAN?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Former and present holders of constitutional posts are excluded from eligibility under PM-KISAN [4].",
+        "verified_summary": "No claims in the draft answer passed NLI verification against the cited passages.",
+        "stats": {
+          "total_claims": 1,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 1,
+          "faithfulness": 0.0,
+          "hallucination_rate": 1.0
+        }
+      },
+      {
+        "id": 8,
+        "category": "exclusions",
+        "answerable": true,
+        "question": "Are Mayors of Municipal Corporations and Chairpersons of District Panchayats excluded?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Mayors of Municipal Corporations and Chairpersons of District Panchayats are excluded from the scheme [4].",
+        "verified_summary": "Mayors of Municipal Corporations and Chairpersons of District Panchayats are excluded from the scheme. [4]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 9,
+        "category": "exclusions",
+        "answerable": true,
+        "question": "Which category of government employees is exempt from the government-employee exclusion?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Multi Tasking Staff / Class IV / Group D employees are exempt from the government-employee exclusion [6].",
+        "verified_summary": "No claims in the draft answer passed NLI verification against the cited passages.",
+        "stats": {
+          "total_claims": 1,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 1,
+          "faithfulness": 0.0,
+          "hallucination_rate": 1.0
+        }
+      },
+      {
+        "id": 10,
+        "category": "exclusions",
+        "answerable": true,
+        "question": "What monthly pension amount disqualifies superannuated or retired pensioners from PM-KISAN?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Superannuated or retired pensioners with a monthly pension of Rs.10,000 or more are excluded from PM-KISAN [6].",
+        "verified_summary": "Superannuated or retired pensioners with a monthly pension of Rs.10,000 or more are excluded from PM-KISAN. [6]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 11,
+        "category": "exclusions",
+        "answerable": true,
+        "question": "Are income tax payers eligible for PM-KISAN?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Income tax payers are excluded from PM\u2011KISAN benefits [6].",
+        "verified_summary": "No claims in the draft answer passed NLI verification against the cited passages.",
+        "stats": {
+          "total_claims": 1,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 1,
+          "faithfulness": 0.0,
+          "hallucination_rate": 1.0
+        }
+      },
+      {
+        "id": 12,
+        "category": "exclusions",
+        "answerable": true,
+        "question": "Which practicing professionals are excluded under PM-KISAN?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Doctors, Engineers, Lawyers, Chartered Accountants, and Architects are excluded under PM-KISAN [6].",
+        "verified_summary": "No claims in the draft answer passed NLI verification against the cited passages.",
+        "stats": {
+          "total_claims": 5,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 5,
+          "faithfulness": 0.0,
+          "hallucination_rate": 1.0
+        }
+      },
+      {
+        "id": 13,
+        "category": "exclusions",
+        "answerable": true,
+        "question": "Are Non-Resident Indians (NRIs) eligible if they own land?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "NRIs are excluded from any benefit under the scheme, even if they own land [7,6].",
+        "verified_summary": "NRIs are excluded from any benefit under the scheme. [7, 6]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 14,
+        "category": "exclusions",
+        "answerable": true,
+        "question": "How can a State certify exclusion eligibility if the beneficiary does not reside in the village?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The State can certify exclusion eligibility based on a declaration by another adult family member if the beneficiary is not available or does not reside in the village [7].",
+        "verified_summary": "If a beneficiary does not reside in the village, the State/UT Government may certify exclusion eligibility based on a declaration by another adult member of the beneficiary's family. [7]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 15,
+        "category": "exclusions",
+        "answerable": true,
+        "question": "What is the consequence of making an incorrect self-declaration?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Beneficiary liable for recovery of transferred financial benefit and other penal actions as per law [7].",
+        "verified_summary": "Beneficiary shall be liable for recovery of transferred financial benefit and other penal actions as per law. [7]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 16,
+        "category": "eligibility_dates",
+        "answerable": true,
+        "question": "Which regions have an exception to the rule requiring names in land records?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "North\u2011East States and Jharkhand have an exception to the rule requiring names in land records [8].",
+        "verified_summary": "North\u2011East States and Jharkhand have an exception to the rule requiring names in land records. [8]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 17,
+        "category": "eligibility_dates",
+        "answerable": true,
+        "question": "What is the cut-off date for determining beneficiary eligibility and for how many years do changes not count?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The cut\u2011off date is 01.02.2019 and changes thereafter are not considered for the next 5 years [8].",
+        "verified_summary": "The cut\u2011off date for determining beneficiary eligibility is 01.02.2019. [8] No changes after that date are considered for eligibility for the next 5 years. [8]",
+        "stats": {
+          "total_claims": 2,
+          "supported": 2,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 18,
+        "category": "eligibility_dates",
+        "answerable": true,
+        "question": "Under what circumstance does the 01.02.2019 cut-off date not apply?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The 01.02.2019 cut\u2011off date does not apply when the transfer of ownership of cultivable land occurs on account of succession due to death.",
+        "verified_summary": "The 01.02.2019 cut\u2011off date does not apply when the transfer of ownership of cultivable land occurs on account of succession due to death. [8, 9]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 19,
+        "category": "eligibility_dates",
+        "answerable": true,
+        "question": "How is the benefit calculated if land ownership was transferred between 01.12.2018 and 31.01.2019?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Benefit is calculated as a proportionate amount for the 4\u2011month period from the date of transfer until 31.03.2019, as per Clause\u00a05.3 of the Operational Guidelines.",
+        "verified_summary": "Benefit is calculated as a proportionate amount for the 4\u2011month period December\u00a02018\u2013March\u00a02019. [10] The proportionate amount is calculated from the date of transfer until 31.03.2019. [10] Clause\u00a05.3 of the Operational Guidelines applies to transfers between 01.12.2018 and 31.01.2019, providing for this proportionate calculation. [12]",
+        "stats": {
+          "total_claims": 3,
+          "supported": 3,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 20,
+        "category": "eligibility_dates",
+        "answerable": true,
+        "question": "If cultivable land is transferred by Sale Deed, Partition Deed, or Gift Deed after 01.02.2019, is the transferee eligible?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The transferee is not eligible under the scheme.",
+        "verified_summary": "The transferee will not be eligible under the scheme. [13] Transferees are not entitled for any benefits under PM-KISAN in such cases. [17]",
+        "stats": {
+          "total_claims": 2,
+          "supported": 2,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 21,
+        "category": "eligibility_dates",
+        "answerable": true,
+        "question": "What happens to the transferor if their family has no cultivable land left after transferring land post-01.02.2019?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The transferor becomes ineligible if the family has no cultivable land after the transfer post\u201101.02.2019 [13].",
+        "verified_summary": "The transferor will become ineligible if the family of the transferor does not have any cultivable land subsequent to such a transfer. [13]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 22,
+        "category": "eligibility_dates",
+        "answerable": true,
+        "question": "If a State uploads a beneficiary's name in a particular 4-month trimester, which installments do they receive?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Beneficiaries whose names are uploaded in a 4\u2011month trimester receive benefits for that trimester and for all subsequent trimesters in the same financial year [17].",
+        "verified_summary": "Beneficiaries whose names are uploaded in a 4\u2011month trimester receive benefits for that trimester. [17]",
+        "stats": {
+          "total_claims": 2,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 1,
+          "faithfulness": 0.5,
+          "hallucination_rate": 0.5
+        }
+      },
+      {
+        "id": 23,
+        "category": "state_exceptions",
+        "answerable": true,
+        "question": "Which ministries and officials form the Committee approving alternate mechanisms for North Eastern States?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The Committee approving alternate mechanisms for North Eastern States is composed of the Ministry of Development of North East Region (DoNER), the Ministry of Rural Development (Department of Land Resources), the Union Agriculture Minister, and the concerned State Chief Ministers or their Ministerial representatives [18].",
+        "verified_summary": "The Committee includes the Ministry of Development of North East Region (DoNER). [18] The Committee includes the Ministry of Rural Development (Department of Land Resources). [18] The Committee includes the Union Agriculture Minister. [18] The Committee includes the concerned State Chief Ministers or their Ministerial representatives. [18]",
+        "stats": {
+          "total_claims": 4,
+          "supported": 4,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 24,
+        "category": "state_exceptions",
+        "answerable": true,
+        "question": "How are bona fide beneficiaries identified in Manipur?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Bona fide beneficiaries in Manipur are identified by a certificate issued by the village authority (Chairman/Chief) authorizing a tribal family to cultivate land, authenticated by sub\u2011divisional officers [19].",
+        "verified_summary": "Bona fide beneficiaries in Manipur are identified by a certificate issued by the village authority (Chairman/Chief) authorizing a tribal family to cultivate land. [19] The certificate is authenticated by the concerned sub\u2011divisional officers. [19]",
+        "stats": {
+          "total_claims": 2,
+          "supported": 2,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 25,
+        "category": "state_exceptions",
+        "answerable": true,
+        "question": "Who must verify and countersign landholding certificates in Nagaland?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The administrative head of the circle/sub\u2011division verifies and the Deputy Commissioner of the District countersigns the land\u2011holding certificates in Nagaland.",
+        "verified_summary": "The administrative head of the circle/sub\u2011division verifies the land\u2011holding certificate. [21] The Deputy Commissioner of the District countersigns the land\u2011holding certificate. [21]",
+        "stats": {
+          "total_claims": 2,
+          "supported": 2,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 26,
+        "category": "state_exceptions",
+        "answerable": true,
+        "question": "Which Agriculture Census proviso applies to Jhum land beneficiaries in Nagaland?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The Agriculture Census proviso that the beneficiary's name must be included in the state of Nagaland\u2019s Agriculture Census of 2015-16 applies to Jhum land beneficiaries in Nagaland.",
+        "verified_summary": "The beneficiary's name must be included in the state of Nagaland\u2019s Agriculture Census of 2015-16. [22]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 27,
+        "category": "state_exceptions",
+        "answerable": true,
+        "question": "What lineage document is used to identify beneficiaries in Jharkhand?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The lineage document used is the Vanshavali (Lineage) [23].",
+        "verified_summary": "The lineage document used to identify beneficiaries in Jharkhand is the Vanshavali (Lineage). [23]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 28,
+        "category": "portal_transfer",
+        "answerable": true,
+        "question": "Which fields must States capture in the village-level beneficiary database?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "States must capture Name, Age, Gender, Category (SC/ST), Aadhaar Number, Bank Account Number, and Mobile Number in the village-level beneficiary database [24].",
+        "verified_summary": "Category (SC/ST) [24]",
+        "stats": {
+          "total_claims": 7,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 6,
+          "faithfulness": 0.1429,
+          "hallucination_rate": 0.8571
+        }
+      },
+      {
+        "id": 29,
+        "category": "state_exceptions",
+        "answerable": true,
+        "question": "Which three States were exempted from mandatory Aadhaar until 31.03.2021?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Assam, Meghalaya, and Jammu & Kashmir were exempted from mandatory Aadhaar until 31.03.2021 [26, 43].",
+        "verified_summary": "No claims in the draft answer passed NLI verification against the cited passages.",
+        "stats": {
+          "total_claims": 1,
+          "supported": 0,
+          "unsupported": 1,
+          "contradicted": 0,
+          "faithfulness": 0.0,
+          "hallucination_rate": 1.0
+        }
+      },
+      {
+        "id": 30,
+        "category": "state_exceptions",
+        "answerable": true,
+        "question": "What alternative ID documents can be used in Assam, Meghalaya, and J&K when Aadhaar is unavailable?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Driving Licence, Voters\u2019 ID Card, NREGA Job Card, or any other identification documents issued by Central / State / UT Governments or their authorities can be used as alternative ID documents in Assam, Meghalaya, and J&K when Aadhaar is unavailable [25].",
+        "verified_summary": "Driving Licence can be used as an alternative ID document. [25] Voters\u2019 ID Card can be used as an alternative ID document. [25] NREGA Job Card can be used as an alternative ID document. [25] Any other identification documents issued by Central / State / UT Governments or their authorities can be used as an alternative ID document. [25]",
+        "stats": {
+          "total_claims": 4,
+          "supported": 4,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 31,
+        "category": "monitoring",
+        "answerable": true,
+        "question": "Who heads the National-level Review Committee for PM-KISAN?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The Review Committee will be headed by Cabinet Secretary [30].",
+        "verified_summary": "The Review Committee will be headed by Cabinet Secretary. [30]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 32,
+        "category": "monitoring",
+        "answerable": true,
+        "question": "Within what timeframe should grievances or complaints be disposed of?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Grievances or complaints should be disposed of within two weeks [30].",
+        "verified_summary": "Grievances or complaints should be disposed off within two weeks. [30]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 33,
+        "category": "monitoring",
+        "answerable": true,
+        "question": "Under which law is the Central Project Monitoring Unit (PMU) registered and who heads it?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The Central PMU is registered under the Societies Registration Act, 1860 and is headed by a Chief Executive Officer (CEO).",
+        "verified_summary": "The Central PMU is registered under the Societies Registration Act, 1860. [31] The Central PMU is headed by a Chief Executive Officer (CEO). [31]",
+        "stats": {
+          "total_claims": 2,
+          "supported": 2,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 34,
+        "category": "facts_numbers",
+        "answerable": true,
+        "question": "What percentage of transferred installments can the Central Government provide to States/UTs for administrative charges and PMUs?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "0.125% of the amount of installments transferred to beneficiaries can be transferred by Central Government to State / UT Government for administrative charges and PMUs [32].",
+        "verified_summary": "0.125% of the amount of installments transferred to beneficiaries can be transferred by Central Government to State / UT Government to cover the expenditure on their PMUs and other related administrative expenses. [32]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 35,
+        "category": "portal_transfer",
+        "answerable": true,
+        "question": "Through which financial system does the PM-Kisan Portal transfer cash benefits?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The PM\u2011Kisan Portal transfers cash benefits through the Public Financial Management System (PFMS) [35].",
+        "verified_summary": "PM\u2011Kisan Portal transfers cash benefits through the Public Financial Management System (PFMS). [35]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 36,
+        "category": "portal_transfer",
+        "answerable": true,
+        "question": "Which farmer attributes on the PM-Kisan Portal are optional?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The optional farmer attributes on the PM\u2011Kisan Portal are Father name, Address, Mobile Number, Date of Birth/Age, Farm\u2011Size in Hectare, Survey Number, and Khasra Number [36].",
+        "verified_summary": "Father name is an optional farmer attribute. [36] Address is an optional farmer attribute. [36] Mobile Number is an optional farmer attribute. [36] Survey Number is an optional farmer attribute. [36] Khasra Number is an optional farmer attribute. [36]",
+        "stats": {
+          "total_claims": 7,
+          "supported": 5,
+          "unsupported": 2,
+          "contradicted": 0,
+          "faithfulness": 0.7143,
+          "hallucination_rate": 0.2857
+        }
+      },
+      {
+        "id": 37,
+        "category": "portal_transfer",
+        "answerable": true,
+        "question": "How many ways can a State or UT onboard onto the PM-Kisan Portal?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "There are 3 ways for a State or UT to onboard onto the PM-Kisan Portal [38].",
+        "verified_summary": "There are 3 ways for a State or UT to onboard onto the PM-Kisan Portal. [38]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 38,
+        "category": "portal_transfer",
+        "answerable": true,
+        "question": "Which existing databases can be utilized to prepare farmer records on the PM-Kisan Portal?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Databases of Pradhan Mantri Fasal Bima Yojana (PMFBY), Soil Health Cards, and Socio Economic and Caste Census (SECC) can be utilized to prepare farmer records on the PM-Kisan Portal [39].",
+        "verified_summary": "Databases of Pradhan Mantri Fasal Bima Yojana (PMFBY), Soil Health Cards, and Socio Economic and Caste Census (SECC) can be utilized to prepare farmer records on the PM-Kisan Portal. [39]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 39,
+        "category": "portal_transfer",
+        "answerable": true,
+        "question": "Who e-signs the verified farmers list before the State Nodal Officer submits it to DAC&FW?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The verified farmers list is e\u2011signed by the District level or block/tehsil/taluka level officials before the State Nodal Officer submits it to DAC&FW.",
+        "verified_summary": "No claims in the draft answer passed NLI verification against the cited passages.",
+        "stats": {
+          "total_claims": 2,
+          "supported": 0,
+          "unsupported": 1,
+          "contradicted": 1,
+          "faithfulness": 0.0,
+          "hallucination_rate": 1.0
+        }
+      },
+      {
+        "id": 40,
+        "category": "portal_transfer",
+        "answerable": true,
+        "question": "From which trimester onwards was an Aadhaar-seeded database mandatory for all installment payments?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Aadhaar\u2011seeded database became mandatory from the December\u202f2019\u202f\u2013\u202fMarch\u202f2020 trimester onwards.",
+        "verified_summary": "Aadhaar\u2011seeded database was mandatory for all installment payments from the December\u202f2019\u202f\u2013\u202fMarch\u202f2020 trimester onwards. [43, 45]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 41,
+        "category": "portal_transfer",
+        "answerable": true,
+        "question": "Which existing scheme's sponsoring bank or notional account model may States reuse for PM-KISAN?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "States may reuse the sponsoring bank or notional account model of MGNREGS (Mahatma Gandhi National Rural Employment Guarantee Scheme) [49, 46].",
+        "verified_summary": "No claims in the draft answer passed NLI verification against the cited passages.",
+        "stats": {
+          "total_claims": 2,
+          "supported": 0,
+          "unsupported": 2,
+          "contradicted": 0,
+          "faithfulness": 0.0,
+          "hallucination_rate": 1.0
+        }
+      },
+      {
+        "id": 42,
+        "category": "portal_transfer",
+        "answerable": true,
+        "question": "What types of destination banks can hold a PM-KISAN beneficiary's account?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The destination bank can be a Schedule Bank, Post office, Rural Bank, Cooperative Bank or any other Financial Institution [47].",
+        "verified_summary": "The destination bank can be a Schedule Bank, Post office, Rural Bank, Cooperative Bank or any other Financial Institution. [47]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 43,
+        "category": "portal_transfer",
+        "answerable": true,
+        "question": "How is a beneficiary intimated when funds are credited, and when is credit confirmation sent back to DAC&FW?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Beneficiary is notified via SMS, and DAC&FW receives confirmation the next day.",
+        "verified_summary": "Beneficiary is intimated about credit of amount to his account by Short Messaging Service (SMS). [51] Confirmation of credit to the beneficiary account is received back by the DAC&FW on the day next to the day of credit to the beneficiary account. [51]",
+        "stats": {
+          "total_claims": 2,
+          "supported": 2,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 44,
+        "category": "monitoring",
+        "answerable": true,
+        "question": "Where are beneficiary lists displayed for transparency, and what percentage of beneficiaries should States check annually?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "Beneficiary lists are displayed at Panchayats for transparency, and States should check about 5% of beneficiaries annually.",
+        "verified_summary": "Beneficiary lists are displayed at Panchayats. [52]",
+        "stats": {
+          "total_claims": 2,
+          "supported": 1,
+          "unsupported": 1,
+          "contradicted": 0,
+          "faithfulness": 0.5,
+          "hallucination_rate": 0.5
+        }
+      },
+      {
+        "id": 45,
+        "category": "monitoring",
+        "answerable": true,
+        "question": "For how long is the list of beneficiaries identified by States/UTs valid?",
+        "answered": true,
+        "abstained_low_score": false,
+        "raw_summary": "The list of beneficiaries identified by States/UTs shall be valid for one year [53].",
+        "verified_summary": "The list of beneficiaries identified by States/UTs shall be valid for one year. [53]",
+        "stats": {
+          "total_claims": 1,
+          "supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 46,
+        "category": "out_of_scope",
+        "answerable": false,
+        "question": "What is the Minimum Support Price (MSP) for wheat fixed by the Government of India in 2025?",
+        "answered": false,
+        "abstained_low_score": false,
+        "raw_summary": "I could not find enough information in the provided document to answer this question.",
+        "verified_summary": "I could not find enough information in the provided document to answer this question.",
+        "stats": {
+          "total_claims": 0,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 47,
+        "category": "out_of_scope",
+        "answerable": false,
+        "question": "What interest rate does SBI charge on a Kisan Credit Card loan above Rs. 3 lakh?",
+        "answered": false,
+        "abstained_low_score": false,
+        "raw_summary": "I could not find enough information in the provided document to answer this question.",
+        "verified_summary": "I could not find enough information in the provided document to answer this question.",
+        "stats": {
+          "total_claims": 0,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 48,
+        "category": "out_of_scope",
+        "answerable": false,
+        "question": "What is the GST tax percentage applied to agricultural tractors in India?",
+        "answered": false,
+        "abstained_low_score": false,
+        "raw_summary": "I could not find enough information in the provided document to answer this question.",
+        "verified_summary": "I could not find enough information in the provided document to answer this question.",
+        "stats": {
+          "total_claims": 0,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 49,
+        "category": "out_of_scope",
+        "answerable": false,
+        "question": "How many centimeters of annual rainfall does Bengaluru receive on average?",
+        "answered": false,
+        "abstained_low_score": true,
+        "raw_summary": "I could not find enough information in the provided document to answer this question.",
+        "verified_summary": "I could not find enough information in the provided document to answer this question.",
+        "stats": {
+          "total_claims": 0,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 50,
+        "category": "out_of_scope",
+        "answerable": false,
+        "question": "Who won the 2024 ICC Men's T20 World Cup final?",
+        "answered": false,
+        "abstained_low_score": true,
+        "raw_summary": "I could not find enough information in the provided document to answer this question.",
+        "verified_summary": "I could not find enough information in the provided document to answer this question.",
+        "stats": {
+          "total_claims": 0,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 51,
+        "category": "out_of_scope",
+        "answerable": false,
+        "question": "What is the exact crop insurance premium rate for Kharif paddy under PMFBY?",
+        "answered": false,
+        "abstained_low_score": false,
+        "raw_summary": "I could not find enough information in the provided document to answer this question.",
+        "verified_summary": "I could not find enough information in the provided document to answer this question.",
+        "stats": {
+          "total_claims": 0,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 52,
+        "category": "out_of_scope",
+        "answerable": false,
+        "question": "What is the maximum housing subsidy offered under Pradhan Mantri Awas Yojana?",
+        "answered": false,
+        "abstained_low_score": false,
+        "raw_summary": "I could not find enough information in the provided document to answer this question.",
+        "verified_summary": "I could not find enough information in the provided document to answer this question.",
+        "stats": {
+          "total_claims": 0,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 53,
+        "category": "out_of_scope",
+        "answerable": false,
+        "question": "What is the nitrogen content percentage in neem-coated urea bags?",
+        "answered": false,
+        "abstained_low_score": true,
+        "raw_summary": "I could not find enough information in the provided document to answer this question.",
+        "verified_summary": "I could not find enough information in the provided document to answer this question.",
+        "stats": {
+          "total_claims": 0,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 54,
+        "category": "out_of_scope",
+        "answerable": false,
+        "question": "Which Python version is required to run PyMuPDF?",
+        "answered": false,
+        "abstained_low_score": true,
+        "raw_summary": "I could not find enough information in the provided document to answer this question.",
+        "verified_summary": "I could not find enough information in the provided document to answer this question.",
+        "stats": {
+          "total_claims": 0,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      },
+      {
+        "id": 55,
+        "category": "out_of_scope",
+        "answerable": false,
+        "question": "What is the toll-free helpline number for PM-KISAN customer care?",
+        "answered": false,
+        "abstained_low_score": false,
+        "raw_summary": "I could not find enough information in the provided document to answer this question.",
+        "verified_summary": "I could not find enough information in the provided document to answer this question.",
+        "stats": {
+          "total_claims": 0,
+          "supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "faithfulness": 1.0,
+          "hallucination_rate": 0.0
+        }
+      }
+    ]
+  }
+}

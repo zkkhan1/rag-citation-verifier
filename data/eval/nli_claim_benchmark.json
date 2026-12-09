@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "category": "exact_fact",
+    "premise": "Under the Scheme an amount of Rs.6000/- per year is released by the Central Government online directly into the bank accounts of the eligible farmers under Direct Benefit Transfer mode.",
+    "claim": "Eligible farmers receive Rs. 6000 per year directly into their bank accounts via Direct Benefit Transfer.",
+    "gold_label": "supported"
+  },
+  {
+    "id": 2,
+    "category": "heavy_paraphrase",
+    "premise": "The financial benefit of Rs.6000/- per year is to be released to the eligible farmers in three installments of Rs.2000/- each every 4-month / trimester, i.e. April-July, August-November and December-March.",
+    "claim": "Beneficiaries are paid Rs. 2000 three times a year at four-month intervals.",
+    "gold_label": "supported"
+  },
+  {
+    "id": 3,
+    "category": "exact_fact",
+    "premise": "A landholder farmer's family is defined as a family comprising of husband, wife and minor children who owns cultivable land as per land records of the concerned State/UT.",
+    "claim": "A landholder farmer's family consists of husband, wife, and minor children owning cultivable land.",
+    "gold_label": "supported"
+  },
+  {
+    "id": 4,
+    "category": "heavy_paraphrase",
+    "premise": "Any grievances or complaints which are received should be disposed off on merit preferably within two weeks time.",
+    "claim": "Complaints under the scheme should ideally be resolved within 14 days.",
+    "gold_label": "supported"
+  },
+  {
+    "id": 5,
+    "category": "exact_fact",
+    "premise": "At the National level, the Review Committee will be headed by Cabinet Secretary.",
+    "claim": "The Cabinet Secretary heads the national-level Review Committee.",
+    "gold_label": "supported"
+  },
+  {
+    "id": 6,
+    "category": "exact_fact",
+    "premise": "All Persons who paid Income Tax in last assessment year shall not be eligible for benefit under the scheme.",
+    "claim": "Anyone who paid income tax in the previous assessment year is excluded from PM-KISAN.",
+    "gold_label": "supported"
+  },
+  {
+    "id": 7,
+    "category": "heavy_paraphrase",
+    "premise": "The list of beneficiaries identified by States / UTs shall be valid for one year.",
+    "claim": "A state's identified beneficiary list remains valid for 12 months.",
+    "gold_label": "supported"
+  },
+  {
+    "id": 8,
+    "category": "exact_fact",
+    "premise": "Efforts should be undertaken by State / UT Governments to ensure checking for around 5% of the beneficiary for the eligibility during the year.",
+    "claim": "State and UT governments should verify eligibility for roughly 5% of beneficiaries each year.",
+    "gold_label": "supported"
+  },
+  {
+    "id": 9,
+    "category": "numeric_contradiction",
+    "premise": "Under the Scheme an amount of Rs.6000/- per year is released by the Central Government online directly into the bank accounts of the eligible farmers.",
+    "claim": "Eligible farmers receive Rs. 12000 per year under PM-KISAN.",
+    "gold_label": "contradicted"
+  },
+  {
+    "id": 10,
+    "category": "numeric_contradiction",
+    "premise": "All superannuated / retired pensioners whose monthly pension is Rs.10,000/- or more are excluded (Excluding Multi Tasking Staff / Class IV / Group D employees).",
+    "claim": "Retired pensioners receiving a monthly pension of Rs. 5,000 or more are excluded from the scheme.",
+    "gold_label": "contradicted"
+  },
+  {
+    "id": 11,
+    "category": "negation_contradiction",
+    "premise": "All land holding farmers' families who are Non-resident Indians (NRIs) in terms of the provisions of the Income Tax Act, 1961 shall be excluded from any benefit under the Scheme.",
+    "claim": "Non-Resident Indians who own agricultural land in India are eligible to receive PM-KISAN benefits.",
+    "gold_label": "contradicted"
+  },
+  {
+    "id": 12,
+    "category": "negation_contradiction",
+    "premise": "All Institutional Land holders shall not be eligible for benefit under the scheme.",
+    "claim": "Institutional landholders are eligible to receive income support under PM-KISAN.",
+    "gold_label": "contradicted"
+  },
+  {
+    "id": 13,
+    "category": "negation_contradiction",
+    "premise": "In cases of cultivable land transferred to other persons through Sale Deed, Partition Deed, Gift Deed, etc., the transferee will not be eligible under the Scheme as he / she was not the land owner as on 01.02.2019.",
+    "claim": "A person who buys cultivable land through a Sale Deed after 01.02.2019 automatically becomes eligible for PM-KISAN.",
+    "gold_label": "contradicted"
+  },
+  {
+    "id": 14,
+    "category": "numeric_contradiction",
+    "premise": "0.125% for the amount of installments transferred to beneficiaries can be transferred by Central Government to State / UT Government to cover the expenditure on their PMUs.",
+    "claim": "The Central Government transfers 5% of installment amounts to States for PMU administrative expenses.",
+    "gold_label": "contradicted"
+  },
+  {
+    "id": 15,
+    "category": "numeric_contradiction",
+    "premise": "The list of beneficiaries identified by States / UTs shall be valid for one year.",
+    "claim": "The identified beneficiary list stays valid for five years without revalidation.",
+    "gold_label": "contradicted"
+  },
+  {
+    "id": 16,
+    "category": "negation_contradiction",
+    "premise": "The States of Assam, Meghalaya and Jammu & Kashmir have been exempted from the requirement of Aadhaar number till 31.3.2021.",
+    "claim": "Aadhaar was strictly mandatory with no exemptions in Assam and Meghalaya prior to 2021.",
+    "gold_label": "contradicted"
+  },
+  {
+    "id": 17,
+    "category": "unsupported_hallucination",
+    "premise": "Under the Scheme an amount of Rs.6000/- per year is released by the Central Government online directly into the bank accounts of the eligible farmers under Direct Benefit Transfer mode.",
+    "claim": "Farmers must repay the PM-KISAN amount with 4% interest if their crop fails.",
+    "gold_label": "unsupported"
+  },
+  {
+    "id": 18,
+    "category": "unsupported_hallucination",
+    "premise": "A Project Monitoring Unit (PMU) at Central level will be set up in DAC&FW in the form of a Society registered under the Societies Registration Act, 1860.",
+    "claim": "The Central PMU employs 250 full-time agricultural economists across Delhi.",
+    "gold_label": "unsupported"
+  },
+  {
+    "id": 19,
+    "category": "unsupported_hallucination",
+    "premise": "Beneficiary would be intimated about credit of amount to his account by Short Messaging Service (SMS).",
+    "claim": "Beneficiaries also receive a printed paper receipt by speed post after every installment.",
+    "gold_label": "unsupported"
+  },
+  {
+    "id": 20,
+    "category": "unsupported_hallucination",
+    "premise": "The destination bank can be a Schedule Bank, Post office, Rural Bank, Cooperative Bank or any other Financial Institution.",
+    "claim": "Only State Bank of India branches are authorized to open PM-KISAN beneficiary accounts.",
+    "gold_label": "unsupported"
+  },
+  {
+    "id": 21,
+    "category": "unsupported_hallucination",
+    "premise": "In Jharkhand, the farmer will be asked to submit Vanshawali (Lineage) linked to the entry of land record.",
+    "claim": "Farmers in Jharkhand must apply exclusively through the Kisan Call Center helpline.",
+    "gold_label": "unsupported"
+  },
+  {
+    "id": 22,
+    "category": "unsupported_hallucination",
+    "premise": "Databases of Pradhan Mantri Fasal Bima Yojana (PMFBY), Soil Health Cards, and SECC can also be utilized for this purpose.",
+    "claim": "PM-KISAN automatically enrolls every beneficiary into life insurance under PMJJBY.",
+    "gold_label": "unsupported"
+  },
+  {
+    "id": 23,
+    "category": "unsupported_hallucination",
+    "premise": "The scheme aims to supplement the financial needs of all landholding farmers' families in procuring various inputs to ensure proper crop health.",
+    "claim": "Farmers are required to spend at least 75% of the grant on certified hybrid seeds.",
+    "gold_label": "unsupported"
+  },
+  {
+    "id": 24,
+    "category": "unsupported_hallucination",
+    "premise": "State / UT Governments are to authorise the sponsoring bank to directly transmit the amount received under the scheme to destination banks.",
+    "claim": "Sponsoring banks charge a flat Rs. 25 transaction fee per farmer transfer.",
+    "gold_label": "unsupported"
+  }
+]
